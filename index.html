@@ -54,15 +54,11 @@
     }
  
     .glass-card {
-      background: rgba(234, 232, 222, 0.42);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
+      background: #f6f4ec;
     }
  
     .glass-overlay {
-      background: rgba(255, 252, 247, 0.9);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
+      background: rgba(255, 252, 247, 0.95);
     }
  
     .faq-content {
@@ -620,7 +616,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
 <noscript><div><img src="https://mc.yandex.ru/watch/108862476" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
  
-  <nav class="fixed top-0 w-full z-50 bg-white/50 backdrop-blur-xl border-b border-white/30 shadow-[0_10px_30px_rgba(56,56,49,0.05)]">
+  <nav class="fixed top-0 w-full z-50 bg-white/50  border-b border-white/30 shadow-[0_10px_30px_rgba(56,56,49,0.05)]" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)">
     <div class="flex justify-between items-center max-w-7xl mx-auto px-6 md:px-8 py-5">
       <a href="/" class="font-serif text-2xl font-bold tracking-tighter text-[#7b5d22] no-underline hover:opacity-75 transition-opacity">АКУС</a>
  
@@ -935,7 +931,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
  
   <section class="section-space relative min-h-screen flex items-center justify-center py-20 md:py-24 overflow-hidden scroll-mt-24" id="calculator">
     <div class="absolute inset-0 z-0">
-      <img loading="lazy" class="w-full h-full object-cover brightness-[0.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjLc2H7JxGJGFjQPYhiPwNPpKDrr5PqvDVVL3u9_ur7qh4hS1gPntch_QPWLsjmp3LJn1xjufcAV3qYI1LFugD4MRhjYzUJTiQIeDPGN-zbnMorX3deuN3clt9odLXGnAPiweORzAmHr8p6wt2yChF55yerzoCnRYp_yIZQEFBSvJRk3NP1NSH0f1y8Hmi8TpYiHKzHAhBjF8kdl5Be38RJm8Uf_QqIdDTtPz83q_uRbxsfdQWvDe3BegoQ3XAFNa3M24OnJdNESEc" alt="Фон калькулятора стоимости строительства">
+      <img loading="lazy" class="w-full h-full object-cover brightness-[0.4]" src="calc-bg.webp" alt="Фон калькулятора стоимости строительства">
       <div class="absolute inset-0 bg-on-surface/60 mix-blend-multiply"></div>
     </div>
  
@@ -948,7 +944,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
         </p>
       </div>
  
-      <div class="glass-overlay p-5 md:p-10 rounded-[2rem] shadow-2xl border border-white/20 backdrop-blur-2xl">
+      <div class="glass-overlay p-5 md:p-10 rounded-[2rem] shadow-2xl border border-white/20">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-14">
           <div class="space-y-7">
             <div class="space-y-2">
@@ -1043,7 +1039,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
         <h2 class="font-serif">Что говорят заказчики.</h2>
         <p class="text-on-surface-variant">Отзывы с Авито — все на пять звёзд.</p>
       </div>
-      <div class="reviews-grid three">
+      <div class="reviews-carousel" aria-label="Отзывы заказчиков">
     <article class="review-card">
       <div class="review-head">
         <div class="review-avatar" aria-hidden="true">Я</div>
@@ -1177,6 +1173,10 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
         <button type="button" class="review-btn review-shot" data-src="review-nina.webp" data-alt="Отзыв: Нина Владимировна, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
       </div>
     </article>
+      </div>
+      <div class="reviews-nav">
+        <button type="button" class="reviews-arrow" data-dir="-1" aria-label="Предыдущие отзывы"><span class="material-symbols-outlined">arrow_back</span></button>
+        <button type="button" class="reviews-arrow" data-dir="1" aria-label="Следующие отзывы"><span class="material-symbols-outlined">arrow_forward</span></button>
       </div>
     </div>
   </section>
@@ -1586,7 +1586,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
   </script>
 
   <nav class="mobile-nav-shell fixed bottom-8 left-0 right-0 flex justify-center items-center z-50 px-4 md:hidden">
-    <div class="mobile-nav-inner bg-[#eae8de]/82 backdrop-blur-2xl rounded-full px-4 py-2 shadow-[0_30px_50px_rgba(56,56,49,0.08)] flex gap-1 min-w-[320px] items-center justify-around">
+    <div class="mobile-nav-inner bg-[#eae8de]/82  rounded-full px-4 py-2 shadow-[0_30px_50px_rgba(56,56,49,0.08)] flex gap-1 min-w-[320px] items-center justify-around" style="backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)">
       <a class="mobile-nav-link flex flex-col items-center justify-center text-[#56514a] p-2" href="gallery">
         <span class="material-symbols-outlined">photo_library</span>
         <span class="text-[10px] font-bold uppercase tracking-wider mt-1">Проекты</span>

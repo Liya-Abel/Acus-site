@@ -10,6 +10,29 @@
     });
   });
 
+  document.querySelectorAll('.reviews-carousel').forEach(function (track) {
+    var nav = track.nextElementSibling;
+    if (!nav || !nav.classList.contains('reviews-nav')) return;
+    var prev = nav.querySelector('[data-dir="-1"]');
+    var next = nav.querySelector('[data-dir="1"]');
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max - 2;
+      nav.hidden = max <= 2;
+    }
+    function go(dir) {
+      var card = track.querySelector('.review-card');
+      var step = card ? card.getBoundingClientRect().width + 16 : track.clientWidth;
+      track.scrollBy({ left: dir * step, behavior: 'smooth' });
+    }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
   var view = document.createElement('div');
   view.className = 'review-shot-view';
   view.innerHTML = '<img alt=""/>';

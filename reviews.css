@@ -20,6 +20,16 @@
 .review-btn:hover { opacity: 0.75; }
 .review-btn[hidden] { display: none; }
 
+.reviews-carousel { display: flex; gap: 1rem; align-items: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 0.25rem; overscroll-behavior-x: contain; }
+.reviews-carousel::-webkit-scrollbar { display: none; }
+.reviews-carousel > .review-card { flex: 0 0 85%; scroll-snap-align: start; }
+@media (min-width: 640px) { .reviews-carousel > .review-card { flex-basis: calc((100% - 1rem) / 2); } }
+@media (min-width: 1100px) { .reviews-carousel > .review-card { flex-basis: calc((100% - 2rem) / 3); } }
+.reviews-nav { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
+.reviews-arrow { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(116,91,34,0.35); background: #fff; color: #745b22; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background-color .2s, opacity .2s; }
+.reviews-arrow:hover { background: #f6f4ec; }
+.reviews-arrow:disabled { opacity: 0.35; cursor: default; background: #fff; }
+
 .review-shot-view { position: fixed; inset: 0; z-index: 300; background: rgba(14,14,12,0.92); display: none; align-items: center; justify-content: center; padding: 1rem; cursor: zoom-out; }
 .review-shot-view.open { display: flex; }
 .review-shot-view img { max-width: min(96vw, 1000px); max-height: 92vh; object-fit: contain; border-radius: 0.75rem; background: #fff; }
