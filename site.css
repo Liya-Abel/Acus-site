@@ -1,5 +1,6 @@
 /* Общие правки для всех страниц. Подключается после style.css и fonts.css */
 nav a.uppercase { white-space: nowrap; }
+nav.fixed { left: 0; right: 0; }
 
 /* Плашка про cookie (cookies.js) */
 .cookie-bar { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000; max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 1rem; background: #383831; color: #f6f4ec; border-radius: 1rem; padding: 0.9rem 1rem 0.9rem 1.25rem; box-shadow: 0 10px 30px rgba(0,0,0,0.2); font-size: 0.85rem; line-height: 1.45; }
