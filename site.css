@@ -1,6 +1,13 @@
 /* Общие правки для всех страниц. Подключается после style.css и fonts.css */
 nav a.uppercase { white-space: nowrap; }
 
+/* Плашка про cookie (cookies.js) */
+.cookie-bar { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000; max-width: 640px; margin: 0 auto; display: flex; align-items: center; gap: 1rem; background: #383831; color: #f6f4ec; border-radius: 1rem; padding: 0.9rem 1rem 0.9rem 1.25rem; box-shadow: 0 10px 30px rgba(0,0,0,0.2); font-size: 0.85rem; line-height: 1.45; }
+.cookie-bar p { margin: 0; flex: 1; color: inherit; }
+.cookie-bar a { color: #ffdf9e; text-decoration: underline; }
+.cookie-bar button { flex: none; background: #d5b35d; color: #383831; border: 0; border-radius: 9999px; padding: 0.6rem 1.4rem; font-weight: 700; font-size: 0.85rem; cursor: pointer; font-family: 'Manrope', sans-serif; }
+.cookie-bar button:hover { opacity: 0.9; }
+
 /* Планшеты: шапка не помещается целиком, поэтому пункты меню компактнее, а телефон — только значок */
 @media (min-width: 768px) and (max-width: 1099px) {
   nav > div > div.hidden { gap: 1.1rem !important; }
