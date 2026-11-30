@@ -578,7 +578,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
         },
         {
           "@type": "Offer",
-          "itemOffered": {"@type": "Service", "name": "Строительство бытовок и хозблоков", "url": "https://acusdom.ru/project-bytovki.html", "description": "Бытовки под ключ от 55 200 ₽, срок 1–2 дня, гарантия 3 года"},
+          "itemOffered": {"@type": "Service", "name": "Строительство бытовок и хозблоков", "url": "https://acusdom.ru/project-bytovki", "description": "Бытовки под ключ от 55 200 ₽, срок 1–2 дня, гарантия 3 года"},
           "priceSpecification": {"@type": "UnitPriceSpecification", "price": "9919", "priceCurrency": "RUB", "unitText": "м²", "description": "от 9 919 ₽/м²"}
         },
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Пристройки и террасы"}},
@@ -603,6 +603,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
 
   <link rel="stylesheet" href="style.css"/>
   <link rel="stylesheet" href="fonts.css"/>
+  <link rel="stylesheet" href="reviews.css"/>
 </head>
  
 <body class="selection:bg-primary-container selection:text-on-primary-container">
@@ -621,10 +622,10 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
  
   <nav class="fixed top-0 w-full z-50 bg-white/50 backdrop-blur-xl border-b border-white/30 shadow-[0_10px_30px_rgba(56,56,49,0.05)]">
     <div class="flex justify-between items-center max-w-7xl mx-auto px-6 md:px-8 py-5">
-      <a href="index.html" class="font-serif text-2xl font-bold tracking-tighter text-[#7b5d22] no-underline hover:opacity-75 transition-opacity">АКУС</a>
+      <a href="/" class="font-serif text-2xl font-bold tracking-tighter text-[#7b5d22] no-underline hover:opacity-75 transition-opacity">АКУС</a>
  
       <div class="desktop-only hidden md:flex gap-10">
-        <a class="font-medium text-sm uppercase tracking-widest text-[#56514a] hover:text-[#745b22] transition-colors" href="gallery.html">Проекты</a>
+        <a class="font-medium text-sm uppercase tracking-widest text-[#56514a] hover:text-[#745b22] transition-colors" href="gallery">Проекты</a>
         <a class="font-medium text-sm uppercase tracking-widest text-[#56514a] hover:text-[#745b22] transition-colors" href="#services">Услуги</a>
         <a class="font-medium text-sm uppercase tracking-widest text-[#56514a] hover:text-[#745b22] transition-colors" href="#about">О нас</a>
         <a class="font-medium text-sm uppercase tracking-widest text-[#56514a] hover:text-[#745b22] transition-colors" href="#process">Процесс</a>
@@ -743,7 +744,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
           <span class="material-symbols-outlined text-4xl text-primary">cottage</span>
           <h3 class="text-xl font-bold">Бытовки</h3>
           <p class="text-sm text-on-surface-variant leading-relaxed">Компактные и практичные постройки, бытовки и технические блоки – функционально и аккуратно.</p>
-          <a href="project-bytovki.html" class="inline-flex items-center gap-2 text-[#745b22] font-bold uppercase tracking-widest text-sm hover:opacity-70 transition-opacity">Цены и примеры <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+          <a href="project-bytovki" class="inline-flex items-center gap-2 text-[#745b22] font-bold uppercase tracking-widest text-sm hover:opacity-70 transition-opacity">Цены и примеры <span class="material-symbols-outlined text-base">arrow_forward</span></a>
         </div>
  
         <div class="glass-card p-6 md:p-8 rounded-xl space-y-5 hover:-translate-y-1 transition-transform duration-300">
@@ -925,7 +926,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
       </div>
     </div>
 <div class="text-center mt-10">
-      <a href="gallery.html" class="inline-flex items-center gap-2 text-[#745b22] font-bold uppercase tracking-widest text-sm hover:opacity-70 transition-opacity">
+      <a href="gallery" class="inline-flex items-center gap-2 text-[#745b22] font-bold uppercase tracking-widest text-sm hover:opacity-70 transition-opacity">
         Ещё больше работ в портфолио
         <span class="material-symbols-outlined text-base">arrow_forward</span>
       </a>
@@ -1035,6 +1036,151 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
     </div>
   </section>
  
+  <section class="section-space" id="reviews">
+    <div class="max-w-7xl mx-auto px-6 md:px-8">
+      <div class="text-center mb-10 md:mb-14 space-y-3">
+        <span class="text-primary font-bold uppercase tracking-[0.3em] text-xs block">Отзывы</span>
+        <h2 class="font-serif">Что говорят заказчики.</h2>
+        <p class="text-on-surface-variant">Отзывы с Авито — все на пять звёзд.</p>
+      </div>
+      <div class="reviews-grid three">
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">Я</div>
+        <div>
+          <div class="review-name">Яна</div>
+          <div class="review-meta">10 ноября 2026 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Хозблок</div>
+      <a class="review-note" href="project-hozblok">Смотреть этот хозблок →</a>
+      <p class="review-text clamped">Недавно мы решили построить хозблок на нашем участке, и решили попробовать найти исполнителя на Авито, хотя понимали, что это может быть и не самым правильным решением. Забегая вперед, хочу сказать, что всё получилось и прошло хорошо, поскольку Антон оказался именно тем человеком, который смог реализовать наши задумки так, как мы хотели. За что ему огромное спасибо!
+Плюсы:
+Антон максимально корректно посчитал количество материалов и использовал то, что осталось после постройки дома. Все детали были выполнены аккуратно и надежно.
+Сроки выполнения: Работы были завершены в оговоренные сроки. Это очень важно, так как мы планировали использовать хозблок в ближайшее время до наступления зимы. Скорее тут были задержки на нашей стороне, поскольку заказывали и ждали фасадную доску окрашенную на производстве. Плюс несколько раз добавляли новые задачи и хотелки.
+Профессионализм команды: Однозначно можно доверить выполнение строительных работ не переживая за качество. Единственное помните, что не всегда можно сделать хорошо, используя материалы, которыми невозможно получить тот результат, на который рассчитываете. У нас была задача сделать так, чтобы потом не было желания что-то изменить. Поэтому стремились реализовать это сразу. Антон смог проявить индивидуальный подход, хотя как он не раз нам говорил, что мы строим как-будто не хозблок, а что-то вроде небольшого домика. Фактически проект был адаптирован под наши нужды и пожелания. Это позволило получить именно тот результат, который мы хотели и теперь хозблок радует не только нас, но и красуется на первой странице объявления Антона)
+Стоимость работ оказалась немного выше, чем мы обсуждали на старте. Однако, нужно учитывать, что она изменилась пропорционально задачам, которые появились в процессе.
+Рекомендую Антона всем, кто ищет качественное и надежное решение для строительства. Наши друзья уже воспользовались строительными услугами Антона по нашей рекомендации. А вы?</p>
+      <div class="review-reply"><b>Ответ Антона:</b> Спасибо большое. Всегда рад посодействовать!</div>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-yana.webp" data-alt="Отзыв: Яна, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">Е</div>
+        <div>
+          <div class="review-name">Екатерина</div>
+          <div class="review-meta">13 мая 2026 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Каркасный дом 6×8</div>
+      <p class="review-text clamped">Хочу выразить огромную благодарность Антону , за отличную работу по возведению каркасного дома размером 6*8
+С самого начала сотрудничества всё прошло гладко: на этапе обсуждения проекта мастер внимательно выслушал наши пожелания, дал ценные рекомендации по материалам и технологиям, подробно разъяснил все этапы строительства и обозначил чёткие сроки, а так же нас устроила стоимость проекта .
+Особенно хочу отметить качество выполненных работ:
+Каркас собран безупречно — конструкция прочная, ровная, без перекосов. Видно, что работа выполнена профессионально, с соблюдением всех технологических норм.
+Наружная отделка выполнена аккуратно и эстетично. Материалы подобраны грамотно.
+Частичная внутренняя отделка также выполнена на высоком уровне: стены выровнены, все элементы смонтированы ровно и надёжно. Создана отличная база для завершения отделки в будущем.
+Отдельно хочется подчеркнуть аккуратность— строительная площадка всегда содержалась в порядке, после завершения работ был проведён тщательный вывоз мусора;
+Антон всегда был на связи, оперативно отвечал на вопросы, информировал о ходе работ и при необходимости предлагал оптимальные решения возникающих задач.
+Мы остались полностью довольны результатом .
+Более того, в ближайшем будущем мы планируем обратиться к Антону снова — для строительства террасы у бассейна. Уверены, что и этот проект будет реализован так же профессионально и качественно, как и предыдущий.
+Ещё раз большое спасибо за проделанную работу и ответственный подход!</p>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-ekaterina.webp" data-alt="Отзыв: Екатерина, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">Н</div>
+        <div>
+          <div class="review-name">Ника</div>
+          <div class="review-meta">5 апреля 2025 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Бытовка за один день</div>
+      <p class="review-text clamped">Нашли объявление на Авито и связались с замечательным строителем и очень приятным человеком – Антоном. Заказывали у него бытовку для маминого участка, и остались очень довольны! Антон быстро отвечал на все мои вопросы, учёл все пожелания, рассчитал стоимость в рамках нашего бюджета и согласовал закупку стройматериалов. Доставка была оперативной, а саму бытовку он построил всего за один день. Работа выполнена качественно, всё чётко и без лишних проблем. А еще он подвез мою маму до метро и ей не пришлось ехать на автобусе! Планируем обращаться к нему снова для утепления и обшивки. Большое спасибо!</p>
+      <div class="review-reply"><b>Ответ Антона:</b> Спасибо большое. Всегда рады помочь и поработать</div>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-nika.webp" data-alt="Отзыв: Ника, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">О</div>
+        <div>
+          <div class="review-name">Ольга</div>
+          <div class="review-meta">6 октября 2026 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Пристройка 6×3</div>
+      <p class="review-text clamped">Очень благодарны Антону за пристройку к дому 6*3. Все договоренности были соблюдены, нам даны ценные советы по строительству. На протяжении всей стройки не было претензий к работам: все сделано качественно и аккуратно.Антон - очень тактичный, приятный человек, мастер своего дела!!!</p>
+      <div class="review-reply"><b>Ответ Антона:</b> Большое спасибо. Рад был поучаствовать</div>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-olga.webp" data-alt="Отзыв: Ольга, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">А</div>
+        <div>
+          <div class="review-name">Анастасия</div>
+          <div class="review-meta">25 марта 2025 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Домик 6×4</div>
+      <p class="review-text clamped">Хочу поблагодарить Антона и Андрея за отличную работу . Добросовестные ребята. В наше время это очень ценно. Многие хотят развести на деньги и не особо хотят экономить бюджет клиента. Антон клиентоориентированный, предложил несколько вариантов под наш бюджет, всегда на связи, на все вопросы отвечал. У меня их было очень много и много переживаний. Спасибо вам за терпение. Домик у нас 6 на 4 сделано всё аккуратно.Ещё обратимся к Антону обязательно.Всем рекомендую, даже не сомневайтесь. Доступность в цене и профессионализм на высоте.</p>
+      <div class="review-reply"><b>Ответ Антона:</b> Спасибо большое. Всегда рады поработать и помочь.</div>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-anastasia.webp" data-alt="Отзыв: Анастасия, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">В</div>
+        <div>
+          <div class="review-name">Виктор</div>
+          <div class="review-meta">14 октября 2026 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <p class="review-text clamped">Созвонились по телефону. Хорошо проконсультировал. Помог подобрать материал. Все о чём договорились выполнили.</p>
+      <div class="review-reply"><b>Ответ Антона:</b> Спасибо. Всегда рады помочь</div>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-viktor.webp" data-alt="Отзыв: Виктор, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+    <article class="review-card">
+      <div class="review-head">
+        <div class="review-avatar" aria-hidden="true">Н</div>
+        <div>
+          <div class="review-name">Нина Владимировна</div>
+          <div class="review-meta">28 марта 2026 · Авито, сделка состоялась</div>
+        </div>
+      </div>
+      <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+      <div class="review-meta">Терраса</div>
+      <p class="review-text clamped">Антон мастер своего дела! Спасибо огромное за красивую терассу. Мастера рекомендую! Все как договаривались и даже больше, построенно.</p>
+      <div class="review-actions">
+        <button type="button" class="review-btn review-more" hidden>Читать полностью</button>
+        <button type="button" class="review-btn review-shot" data-src="review-nina.webp" data-alt="Отзыв: Нина Владимировна, скриншот с Авито"><span class="material-symbols-outlined" style="font-size:16px">image</span>Скриншот с Авито</button>
+      </div>
+    </article>
+      </div>
+    </div>
+  </section>
+
   <section class="section-space" id="faq">
     <div class="max-w-3xl mx-auto px-6 md:px-8">
       <h2 class="font-serif mb-10 md:mb-14 text-center">Частые вопросы.</h2>
@@ -1245,7 +1391,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
           />
           <label for="consentCheck" class="text-sm text-on-surface-variant leading-relaxed cursor-pointer">
             Я даю
-            <a href="privacy.html" target="_blank" class="text-primary underline hover:opacity-75 transition-opacity">согласие на обработку персональных данных</a>
+            <a href="privacy" target="_blank" class="text-primary underline hover:opacity-75 transition-opacity">согласие на обработку персональных данных</a>
             в соответствии с Федеральным законом №152-ФЗ
           </label>
         </div>
@@ -1280,7 +1426,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
       <div class="flex flex-col md:flex-row items-center gap-3 text-xs text-[#56514a] tracking-widest uppercase text-center md:text-right">
         <span>Строим без сюрпризов</span>
         <span class="hidden md:inline">·</span>
-        <a href="privacy.html" target="_blank" class="hover:text-[#745b22] transition-colors">Политика конфиденциальности</a>
+        <a href="privacy" target="_blank" class="hover:text-[#745b22] transition-colors">Политика конфиденциальности</a>
       </div>
     </div>
   </footer>
@@ -1441,7 +1587,7 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
 
   <nav class="mobile-nav-shell fixed bottom-8 left-0 right-0 flex justify-center items-center z-50 px-4 md:hidden">
     <div class="mobile-nav-inner bg-[#eae8de]/82 backdrop-blur-2xl rounded-full px-4 py-2 shadow-[0_30px_50px_rgba(56,56,49,0.08)] flex gap-1 min-w-[320px] items-center justify-around">
-      <a class="mobile-nav-link flex flex-col items-center justify-center text-[#56514a] p-2" href="gallery.html">
+      <a class="mobile-nav-link flex flex-col items-center justify-center text-[#56514a] p-2" href="gallery">
         <span class="material-symbols-outlined">photo_library</span>
         <span class="text-[10px] font-bold uppercase tracking-wider mt-1">Проекты</span>
       </a>
@@ -1824,5 +1970,6 @@ _tmr.push({id: "3755711", type: "pageView", start: (new Date()).getTime()});
     <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
   </svg>
 </a>
+<script src="reviews.js"></script>
 </body>
 </html>

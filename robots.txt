@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /privacy.html
+Disallow: /privacy
 
 Sitemap: https://acusdom.ru/sitemap.xml
