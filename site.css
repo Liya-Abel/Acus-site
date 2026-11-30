@@ -1,0 +1,11 @@
+/* Общие правки для всех страниц. Подключается после style.css и fonts.css */
+nav a.uppercase { white-space: nowrap; }
+
+/* Планшеты: шапка не помещается целиком, поэтому пункты меню компактнее, а телефон — только значок */
+@media (min-width: 768px) and (max-width: 1099px) {
+  nav > div > div.hidden { gap: 1.1rem !important; }
+  nav > div > div > a.uppercase { font-size: 0.75rem; letter-spacing: 0.06em; }
+  nav a[href^="tel:"] span:not(.material-symbols-outlined) { display: none !important; }
+  nav > div > div.flex { gap: 0.9rem; }
+  nav a[href*="#contact"].rounded-full { padding: 0.65rem 1.1rem; letter-spacing: 0.06em; }
+}
